@@ -1,0 +1,13 @@
+name: ChunkFixer
+version: '1.0.0'
+main: de.crazydev22.fixer.ChunkFixer
+api-version: '1.21'
+authors: [ CrazyDev22 ]
+
+paper-plugin-loader: de.crazydev22.fixer.Loader
+
+commands:
+  chunkfixer:
+    description: ChunkFixer Command
+    usage: /chunkfixer
+    permission: chunkfixer.command
